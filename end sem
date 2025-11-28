@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KL University Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>KL University Student Portal</h1>
+        <p>Welcome to the official portal for KL University students.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>About</h2>
+            <p>This portal helps students to access academic information and campus resources.</p>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 KL University</p>
+    </footer>
+</body>
+</html>
